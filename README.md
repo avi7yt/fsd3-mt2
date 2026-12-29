@@ -4,7 +4,7 @@ Full Stack Development (MT-2 Practical Examination) web application for reportin
 
 **Repository:** `fsd3-mt2`  
 **Tech Stack:** React.js (Vite), Node.js, Express.js, MongoDB, Mongoose
-
+**Live URL Link:** https://fsd3-mt2-mhfb.onrender.com
 ---
 
 ## Project Structure
